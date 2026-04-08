@@ -1,8 +1,8 @@
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> Hi there! I'm **Sudeep Rai**  
 
-## 📌 Data Analyst | BI Developer | Machine Learning & Cloud Analytics  
+## 📌 Data Professional - Data Analyst | BI Developer | Machine Learning & Cloud Analytics  
 
-**Data Analyst & Business Intelligence Developer** passionate about transforming raw data into actionable insights.  
+**Data Professional** passionate about transforming raw data into actionable insights.  
 I specialise in **cloud‑scale ETL pipelines, interactive dashboards, and predictive models** that drive measurable business outcomes.  
 
 ---
